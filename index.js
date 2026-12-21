@@ -11,6 +11,10 @@ app.get('/yokai', (req, res)=>{
     res.send('yugal me')
 })
 
+app.get('/about', (req, res) =>{
+  res.send('first backend code')
+})
+
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)
 })
