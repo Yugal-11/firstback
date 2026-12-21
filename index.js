@@ -15,9 +15,6 @@ app.get('/about', (req, res) =>{
   res.send('first backend code')
 })
 
-app.get('/loc', (req, res) =>{
-  res.send('checking correct git')
-})
 
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)
